@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Exercise</title>
+</head>
+<body>
+
+  <script>
+    /*
+    const firstName = 'Carlos';
+    const lastName = 'Stevenson';
+    const thisYear = 1965;
+    const birthYear = 1947;
+    const age = thisYear - birthYear;
+    const fullName = firstName + ' ' + lastName;
+
+    const greeting = 'Hello! My name is ' + fullName + ' and I am ' + age + ' years old.';
+
+    console.log(greeting);
+    */
+    /*
+    function favoriteAnimal(animal) {
+      return animal + ' is my favorite animal.';
+    }
+
+    console.log(favoriteAnimal('Dog'));
+    */
+   
+    /*
+    function add7(number) {
+      return number + 7;
+    }
+
+    function multiply(num1, num2) {
+      return num1 * num2;
+    }
+
+    function capitalize(str) {
+      if (str.length === 0) return "";
+      return str[0].toUpperCase() + str.slice(1).toLowerCase();
+    }
+
+    console.log(capitalize('heLlo'));
+
+    function lastLetter(str) {
+      if (str.length === 0) return "";
+      return str[str.length - 1];
+    }
+
+    console.log(lastLetter('world'));
+    */
+
+    let answer = parseInt(prompt("Please enter the number you would like to FizzBuzz up to: "));
+
+    for (let i = 1; i <= answer; i++) {
+      if (i % 3 === 0 && i % 5 === 0) {
+        console.log('FizzBuzz');
+      } else if (i % 3 === 0) {
+        console.log('Fizz');
+      } else if (i % 5 === 0) {
+        console.log('Buzz');
+      } else {
+        console.log(i);
+      }
+    }
+
+  </script>
+  
+</body>
+</html>
